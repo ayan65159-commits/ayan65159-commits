@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Polytechnic+Student;%E2%98%81%EF%B8%8F+AWS+Cloud+Learner;Cybersecurity+Enthusiast+%F0%9F%94%90;AWS+Builder+Center+Contributor;Learning+%26+Building+in+Public;On+a+30-Day+Builder+Streak+%F0%9F%94%A5" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Polytechnic+Student;%E2%98%81%EF%B8%8F+AWS+Cloud+Learner;Cybersecurity+Enthusiast+%F0%9F%94%90;AWS+Builder+Center+Contributor;Learning+%26+Building+in+Public;On+a+90-Day+Builder+Streak+%F0%9F%94%A5" alt="Typing SVG" /></a>
 </div>
 
 <br/>
@@ -40,16 +40,16 @@
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=ayan65159-commits&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&icon_color=FF9900&text_color=ffffff" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats-one-beta-60.vercel.app/api?username=ayan65159-commits&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&icon_color=FF9900&text_color=ffffff" alt="GitHub Stats" width="48%"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayan65159-commits&theme=radical&hide_border=true&background=0d1117&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" alt="GitHub Streak" width="48%"/>
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayan65159-commits&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff" alt="Top Languages" width="48%"/>
+  <img src="https://github-readme-stats-one-beta-60.vercel.app/api/top-langs/?username=ayan65159-commits&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff" alt="Top Languages" width="48%"/>
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayan65159-commits&repo=aws-30-day-challenge&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff" alt="Featured Repo" width="60%"/>
+  <img src="https://github-readme-stats-one-beta-60.vercel.app/api/pin/?username=ayan65159-commits&repo=portfolio&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff" alt="Featured Repo" width="60%"/>
 
 </div>
 
