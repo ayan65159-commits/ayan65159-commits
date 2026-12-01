@@ -47,7 +47,14 @@
 
   <img src="https://github-readme-stats-one-beta-60.vercel.app/api/top-langs/?username=ayan65159-commits&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff" alt="Top Languages" width="48%"/>
 
-  <br/><br/>
+
+</div>
+
+<br/>
+
+## 📌 Featured Project
+
+<div align="center">
 
   <img src="https://github-readme-stats-one-beta-60.vercel.app/api/pin/?username=ayan65159-commits&repo=portfolio&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF9900&text_color=ffffff&cache_seconds=21600" alt="Featured Repo" width="60%"/>
 
